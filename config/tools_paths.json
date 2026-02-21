@@ -1,0 +1,394 @@
+{
+  "version": "2.0",
+  "last_updated": "2026-02-20",
+  
+  "tools": {
+    "nmap": {
+      "name": "Nmap",
+      "description": "Network Mapper",
+      "path": "/usr/bin/nmap",
+      "version_command": "nmap --version",
+      "required": true,
+      "category": "recon"
+    },
+    "rustscan": {
+      "name": "Rustscan",
+      "description": "Fast port scanner",
+      "path": "/usr/bin/rustscan",
+      "version_command": "rustscan --version",
+      "required": false,
+      "category": "recon"
+    },
+    "masscan": {
+      "name": "Masscan",
+      "description": "Mass IP port scanner",
+      "path": "/usr/bin/masscan",
+      "version_command": "masscan --version",
+      "required": false,
+      "category": "recon"
+    },
+    "msfvenom": {
+      "name": "Msfvenom",
+      "description": "Metasploit payload generator",
+      "path": "/usr/bin/msfvenom",
+      "version_command": "msfvenom --version",
+      "required": true,
+      "category": "payload"
+    },
+    "msfconsole": {
+      "name": "Metasploit Console",
+      "description": "Metasploit Framework",
+      "path": "/usr/bin/msfconsole",
+      "version_command": "msfconsole --version",
+      "required": true,
+      "category": "c2"
+    },
+    "empire": {
+      "name": "Empire",
+      "description": "PowerShell Empire",
+      "path": "/usr/bin/empire",
+      "version_command": "empire --version",
+      "required": false,
+      "category": "c2"
+    },
+    "covenant": {
+      "name": "Covenant",
+      "description": ".NET C2 Framework",
+      "path": "/opt/korex-tools/Covenant/Covenant",
+      "version_command": "",
+      "required": false,
+      "category": "c2"
+    },
+    "sliver": {
+      "name": "Sliver",
+      "description": "Cross-platform C2",
+      "path": "/usr/bin/sliver",
+      "version_command": "sliver version",
+      "required": false,
+      "category": "c2"
+    },
+    "sliver_client": {
+      "name": "Sliver Client",
+      "description": "Sliver C2 Client",
+      "path": "/usr/bin/sliver-client",
+      "version_command": "sliver-client --version",
+      "required": false,
+      "category": "c2"
+    },
+    "sliver_server": {
+      "name": "Sliver Server",
+      "description": "Sliver C2 Server",
+      "path": "/usr/bin/sliver-server",
+      "version_command": "sliver-server --version",
+      "required": false,
+      "category": "c2"
+    },
+    "upx": {
+      "name": "UPX",
+      "description": "Ultimate Packer for Executables",
+      "path": "/usr/bin/upx",
+      "version_command": "upx --version",
+      "required": false,
+      "category": "obfuscation"
+    },
+    "donut": {
+      "name": "Donut",
+      "description": "Shellcode generator",
+      "path": "/usr/bin/donut",
+      "version_command": "donut --version",
+      "required": false,
+      "category": "payload"
+    },
+    "veil": {
+      "name": "Veil",
+      "description": "Veil Framework",
+      "path": "/usr/bin/veil",
+      "version_command": "veil --version",
+      "required": false,
+      "category": "payload"
+    },
+    "shellter": {
+      "name": "Shellter",
+      "description": "Dynamic shellcode injector",
+      "path": "/usr/bin/shellter",
+      "version_command": "shellter --version",
+      "required": false,
+      "category": "payload"
+    },
+    "hydra": {
+      "name": "Hydra",
+      "description": "Brute-force tool",
+      "path": "/usr/bin/hydra",
+      "version_command": "hydra --version",
+      "required": false,
+      "category": "exploit"
+    },
+    "medusa": {
+      "name": "Medusa",
+      "description": "Parallel brute-force",
+      "path": "/usr/bin/medusa",
+      "version_command": "medusa --version",
+      "required": false,
+      "category": "exploit"
+    },
+    "winpeas": {
+      "name": "winPEAS",
+      "description": "Windows Privilege Escalation Awesome Scripts",
+      "path": "/usr/share/windows-resources/winpeas/winPEAS.exe",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "linpeas": {
+      "name": "linPEAS",
+      "description": "Linux Privilege Escalation Awesome Scripts",
+      "path": "/usr/share/peass/linpeas.sh",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "mimikatz": {
+      "name": "Mimikatz",
+      "description": "Credential dumper",
+      "path": "/usr/share/windows-resources/mimikatz/x64/mimikatz.exe",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "bloodhound": {
+      "name": "BloodHound",
+      "description": "Active Directory enumeration",
+      "path": "/usr/bin/bloodhound",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "python3": {
+      "name": "Python 3",
+      "description": "Python interpreter",
+      "path": "/usr/bin/python3",
+      "version_command": "python3 --version",
+      "required": true,
+      "category": "system"
+    },
+    "curl": {
+      "name": "curl",
+      "description": "URL transfer tool",
+      "path": "/usr/bin/curl",
+      "version_command": "curl --version",
+      "required": true,
+      "category": "system"
+    },
+    "wget": {
+      "name": "wget",
+      "description": "Download tool",
+      "path": "/usr/bin/wget",
+      "version_command": "wget --version",
+      "required": false,
+      "category": "system"
+    },
+    "mcs": {
+      "name": "Mono C# Compiler",
+      "description": "Compiler pour RATs C#",
+      "path": "/usr/bin/mcs",
+      "version_command": "mcs --version",
+      "required": false,
+      "category": "traditional_rat"
+    },
+    "csc": {
+      "name": "C# Compiler",
+      "description": "Compilateur C# .NET",
+      "path": "/usr/bin/csc",
+      "version_command": "csc -version",
+      "required": false,
+      "category": "traditional_rat"
+    },
+    "vbnc": {
+      "name": "VB.NET Compiler",
+      "description": "Compilateur VB.NET",
+      "path": "/usr/bin/vbnc",
+      "version_command": "vbnc -version",
+      "required": false,
+      "category": "traditional_rat"
+    },
+    "pezor": {
+      "name": "PEzor",
+      "description": "PE obfuscation tool",
+      "path": "/opt/korex-tools/PEzor/PEzor.sh",
+      "version_command": "",
+      "required": false,
+      "category": "evasion"
+    },
+    "scarecrow": {
+      "name": "ScareCrow",
+      "description": "EDR bypass payload generator",
+      "path": "/opt/korex-tools/ScareCrow/ScareCrow",
+      "version_command": "",
+      "required": false,
+      "category": "evasion"
+    },
+    "chisel": {
+      "name": "Chisel",
+      "description": "Fast TCP tunnel over HTTP",
+      "path": "/usr/local/bin/chisel",
+      "version_command": "chisel --version",
+      "required": false,
+      "category": "pivoting"
+    },
+    "ligolo_agent": {
+      "name": "Ligolo-ng Agent",
+      "description": "Ligolo-ng agent for pivoting",
+      "path": "/opt/korex-tools/ligolo-ng/agent",
+      "version_command": "",
+      "required": false,
+      "category": "pivoting"
+    },
+    "ligolo_proxy": {
+      "name": "Ligolo-ng Proxy",
+      "description": "Ligolo-ng proxy server",
+      "path": "/opt/korex-tools/ligolo-ng/proxy",
+      "version_command": "",
+      "required": false,
+      "category": "pivoting"
+    },
+    "sharphound": {
+      "name": "SharpHound",
+      "description": "BloodHound collector for Windows",
+      "path": "/opt/korex-tools/SharpHound/SharpHound.exe",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "bloodhound_py": {
+      "name": "BloodHound.py",
+      "description": "BloodHound collector for Linux",
+      "path": "/usr/bin/bloodhound-python",
+      "version_command": "bloodhound-python --version",
+      "required": false,
+      "category": "postex"
+    },
+    "neo4j": {
+      "name": "Neo4j",
+      "description": "Graph database for BloodHound",
+      "path": "/usr/bin/neo4j",
+      "version_command": "neo4j --version",
+      "required": false,
+      "category": "postex"
+    },
+    "rubeus": {
+      "name": "Rubeus",
+      "description": "Kerberos abuse toolkit",
+      "path": "/opt/korex-tools/Rubeus/Rubeus.exe",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "seatbelt": {
+      "name": "Seatbelt",
+      "description": "Windows enumeration tool",
+      "path": "/opt/korex-tools/Seatbelt/Seatbelt.exe",
+      "version_command": "",
+      "required": false,
+      "category": "postex"
+    },
+    "mythic": {
+      "name": "Mythic C2",
+      "description": "Mythic C2 Framework",
+      "path": "/opt/korex-tools/Mythic",
+      "version_command": "",
+      "required": false,
+      "category": "c2"
+    }
+  },
+
+  "categories": {
+    "recon": {
+      "name": "Reconnaissance",
+      "tools": ["nmap", "rustscan", "masscan"]
+    },
+    "payload": {
+      "name": "Payload Generation",
+      "tools": ["msfvenom", "donut", "veil", "shellter", "upx"]
+    },
+    "traditional_rat": {
+      "name": "Traditional RATs",
+      "tools": ["mcs", "csc", "vbnc"]
+    },
+    "c2": {
+      "name": "C2 Frameworks",
+      "tools": ["msfconsole", "empire", "covenant", "sliver", "sliver_client", "sliver_server", "mythic"]
+    },
+    "exploit": {
+      "name": "Exploitation",
+      "tools": ["hydra", "medusa"]
+    },
+    "postex": {
+      "name": "Post-Exploitation",
+      "tools": ["winpeas", "linpeas", "mimikatz", "bloodhound", "sharphound", "bloodhound_py", "neo4j", "rubeus", "seatbelt"]
+    },
+    "evasion": {
+      "name": "Evasion Tools",
+      "tools": ["pezor", "scarecrow"]
+    },
+    "pivoting": {
+      "name": "Pivoting Tools",
+      "tools": ["chisel", "ligolo_agent", "ligolo_proxy"]
+    },
+    "system": {
+      "name": "System Tools",
+      "tools": ["python3", "curl", "wget"]
+    }
+  },
+
+  "environment": {
+    "kali_paths": {
+      "nmap": "/usr/bin/nmap",
+      "msfvenom": "/usr/bin/msfvenom",
+      "msfconsole": "/usr/bin/msfconsole",
+      "empire": "/usr/share/powershell-empire/empire",
+      "winpeas": "/usr/share/windows-resources/winpeas/winPEAS.exe",
+      "mimikatz": "/usr/share/windows-resources/mimikatz/x64/mimikatz.exe",
+      "mcs": "/usr/bin/mcs",
+      "csc": "/usr/bin/csc",
+      "sliver": "/usr/bin/sliver",
+      "sliver_client": "/usr/bin/sliver-client"
+    },
+    "parrot_paths": {
+      "nmap": "/usr/bin/nmap",
+      "msfvenom": "/usr/bin/msfvenom",
+      "msfconsole": "/usr/bin/msfconsole",
+      "empire": "/usr/share/empire/empire",
+      "mcs": "/usr/bin/mcs"
+    }
+  },
+
+  "installation_commands": {
+    "nmap": "sudo apt install nmap -y",
+    "rustscan": "sudo apt install rustscan -y || cargo install rustscan",
+    "masscan": "sudo apt install masscan -y",
+    "metasploit": "sudo apt install metasploit-framework -y",
+    "empire": "sudo apt install powershell-empire -y",
+    "covenant": "git clone https://github.com/cobbr/Covenant /opt/korex-tools/Covenant",
+    "sliver": "curl https://sliver.sh/install | sudo bash",
+    "upx": "sudo apt install upx -y",
+    "donut": "sudo apt install donut -y",
+    "veil": "sudo apt install veil -y",
+    "shellter": "sudo apt install shellter -y",
+    "hydra": "sudo apt install hydra -y",
+    "medusa": "sudo apt install medusa -y",
+    "winpeas": "wget https://github.com/carlospolop/PEASS-ng/releases/latest/download/winPEAS.exe -O /usr/share/windows-resources/winpeas/winPEAS.exe",
+    "linpeas": "wget https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh -O /usr/share/peass/linpeas.sh",
+    "mimikatz": "sudo apt install mimikatz -y",
+    "bloodhound": "sudo apt install bloodhound -y",
+    "mono": "sudo apt install mono-complete -y",
+    "pezor": "git clone https://github.com/phra/PEzor.git /opt/korex-tools/PEzor && cd /opt/korex-tools/PEzor && bash install.sh",
+    "scarecrow": "git clone https://github.com/optiv/ScareCrow.git /opt/korex-tools/ScareCrow && cd /opt/korex-tools/ScareCrow && go build ScareCrow.go",
+    "chisel": "wget https://github.com/jpillora/chisel/releases/download/v1.9.1/chisel_1.9.1_linux_amd64.gz -O /tmp/chisel.gz && gunzip -c /tmp/chisel.gz > /usr/local/bin/chisel && chmod +x /usr/local/bin/chisel",
+    "ligolo": "git clone https://github.com/tnpitsecurity/ligolo-ng.git /opt/korex-tools/ligolo-ng && cd /opt/korex-tools/ligolo-ng && go build -o agent cmd/agent/main.go && go build -o proxy cmd/proxy/main.go",
+    "sharphound": "wget https://github.com/BloodHoundAD/BloodHound/raw/master/Collectors/SharpHound.exe -O /opt/korex-tools/SharpHound/SharpHound.exe",
+    "bloodhound_py": "pip install bloodhound",
+    "rubeus": "wget https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/Rubeus.exe -O /opt/korex-tools/Rubeus/Rubeus.exe",
+    "seatbelt": "wget https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/Seatbelt.exe -O /opt/korex-tools/Seatbelt/Seatbelt.exe",
+    "mythic": "git clone https://github.com/its-a-feature/Mythic.git /opt/korex-tools/Mythic"
+  }
+}

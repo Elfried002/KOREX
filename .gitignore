@@ -1,0 +1,524 @@
+# Korex - Fichier .gitignore v2.1
+# Version avec support amélioré pour Windows et développement
+# À placer à la racine du projet Korex
+
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+*.pyc
+*.pyd
+*.pyo
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+pip-selfcheck.json
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+poetry.toml
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# ============================================================================
+# IDE / Éditeurs
+# ============================================================================
+
+# VS Code
+.vscode/
+!.vscode/settings.json.example
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+Session.vim
+.viminfo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime-project
+.sublime-workspace
+
+# IntelliJ / PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ============================================================================
+# Korex spécifique - Version 2.1
+# ============================================================================
+
+# Répertoires de données (chemins absolus)
+/usr/share/korex/payloads/*
+/usr/share/korex/reports/*
+/usr/share/korex/loot/*
+/tmp/korex/*
+~/.korex/sessions/*
+~/.korex/logs/*
+!/usr/share/korex/payloads/.gitkeep
+!/usr/share/korex/reports/.gitkeep
+!/usr/share/korex/loot/.gitkeep
+
+# Nouveaux répertoires v2.0
+/usr/share/korex/data/*
+/opt/korex-tools/*
+!/opt/korex-tools/.gitkeep
+
+# Fichiers de logs
+*.log
+korex.log
+korex_debug.log
+*.json.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Fichiers de configuration utilisateur
+/etc/korex/korex.conf
+~/.korex/config.conf
+~/.korex/config/*.conf
+
+# Fichiers de base de données locales
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Fichiers de clés/credentials (ne jamais commiter !)
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.jks
+secrets.txt
+passwords.txt
+credentials.txt
+*.env.local
+*.env.production
+*.secrets
+secrets.yaml
+secrets.yml
+
+# Rapports générés (ne pas versionner)
+*.html
+*.pdf
+*.json
+!config/help_database.json
+!config/tools_paths.json
+
+# Payloads générés (ne jamais commiter !)
+*.exe
+*.dll
+*.elf
+*.apk
+*.bin
+*.raw
+*.ps1
+*.vba
+*.pyc
+*.jar
+*.war
+*.shellcode
+*.bin
+*.scr
+*.cpl
+
+# Fichiers de métadonnées
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================================
+# Tests & Développement
+# ============================================================================
+
+# Tests
+test_output/
+test_reports/
+coverage/
+htmlcov/
+.tox/
+.pytest_cache/
+.pytest/
+*.pytest_cache
+
+# Profiling
+.prof
+.stat
+.calltree
+*.prof
+*.stat
+
+# ============================================================================
+# OS Génériques
+# ============================================================================
+
+# Windows
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.pch
+*.ncb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Windows specific
+[Ww]indows/
+[Tt]emp/
+[Tt]humbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Windows installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# macOS
+*.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+*.app
+*.dmg
+*.pkg
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+*.lock
+*.pid
+*.socket
+*.deb
+*.rpm
+*.tar.gz
+*.tgz
+
+# ============================================================================
+# Sécurité - NE SURTOUT PAS COMMITER
+# ============================================================================
+
+# Fichiers de configuration sensibles
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secrets
+*.keytab
+
+# Fichiers d'identifiants
+.pass
+.password
+.passwd
+.htpasswd
+.htdigest
+*.cred
+*.credential
+*.credentials
+
+# Fichiers d'historique de commandes
+.bash_history
+.zsh_history
+.history
+.fish_history
+
+# ============================================================================
+# Archives
+# ============================================================================
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.gz
+*.xz
+*.lz
+*.lzma
+
+# ============================================================================
+# Dépendances et builds
+# ============================================================================
+
+# Fichiers de dépendances compilés
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+
+# Répertoires de build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ============================================================================
+# Développement Windows spécifique
+# ============================================================================
+
+# Environnements virtuels Windows
+venv/
+venv.bak/
+.venv/
+.virtualenv/
+.virtualenvs/
+
+# Fichiers de configuration PowerShell
+*.ps1
+!install_windows.ps1
+!activate_dev.ps1
+!test_install.ps1
+
+# Fichiers de configuration Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vs/
+*.vscode/
+!.vscode/settings.json.example
+
+# Fichiers de build Windows
+*.exe.manifest
+*.exe.config
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# ============================================================================
+# Fichiers à garder (exceptions)
+# ============================================================================
+
+# Garder les fichiers de configuration d'exemple
+!config/korex.conf.example
+!config/help_database.json
+!config/tools_paths.json
+
+# Garder les fichiers de script importants
+!install.sh
+!check_install.sh
+!install_windows.ps1
+!activate_dev.ps1
+!test_install.ps1
+!.vscode/settings.json.example
+
+# Garder les fichiers de documentation
+!README.md
+!LICENSE
+!CHANGELOG.md
+!CONTRIBUTING.md
+
+# Garder les fichiers vides pour la structure
+!*/**/.gitkeep
+
+# Garder les fichiers de configuration de test
+!tests/conftest.py
+!tests/__init__.py
+!tests/test_*.py
+
+# ============================================================================
+# Fin du .gitignore
+# ============================================================================

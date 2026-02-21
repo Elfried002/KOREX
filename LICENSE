@@ -1,0 +1,74 @@
+                    LICENCE PUBLIQUE KOREX
+                   Version 1.0, Février 2026
+                     Copyright © 2026 Korex
+
+                    TERMES ET CONDITIONS
+
+0. DÉFINITIONS
+   "Logiciel" désigne Korex Framework.
+   "Auteur" désigne les créateurs et contributeurs du Logiciel.
+   "Utilisateur" désigne toute personne utilisant le Logiciel.
+
+1. USAGE ÉDUCATIONNEL ET PROFESSIONNEL
+   Ce logiciel est conçu à des fins éducatives et de tests de pénétration
+   professionnels dans un cadre légal et autorisé.
+   
+   L'Utilisateur s'engage à utiliser ce logiciel UNIQUEMENT :
+   • Sur ses propres systèmes et infrastructures
+   • Dans des environnements de test avec autorisation explicite
+   • Dans le cadre de missions de sécurité avec contrat écrit
+   • Dans des laboratoires d'apprentissage (CTF, HackTheBox, etc.)
+
+2. RESPONSABILITÉ
+   L'Auteur du logiciel décline toute responsabilité concernant :
+   • L'utilisation illégale ou non autorisée du logiciel
+   • Les dommages directs ou indirects causés par l'utilisation du logiciel
+   • La violation de lois ou réglementations par l'Utilisateur
+   
+   L'Utilisateur est seul responsable de la conformité légale de son utilisation.
+
+3. UTILISATIONS INTERDITES
+   Il est strictement interdit d'utiliser ce logiciel pour :
+   • Accéder à des systèmes sans autorisation explicite
+   • Voler, modifier ou détruire des données
+   • Perturber le fonctionnement de services
+   • Mener des activités illégales ou malveillantes
+   • Nuire à des tiers de quelque manière que ce soit
+
+4. DISTRIBUTION ET MODIFICATION
+   • Le code source peut être modifié pour usage personnel
+   • La redistribution est autorisée en conservant cette licence
+   • Les versions modifiées doivent clairement indiquer les changements
+   • Le nom "Korex" ne peut pas être utilisé pour des versions modifiées
+   sans autorisation explicite de l'auteur
+
+5. GARANTIE
+   Le logiciel est fourni "EN L'ÉTAT", sans garantie d'aucune sorte,
+   expresse ou implicite, y compris mais sans s'y limiter les garanties
+   de qualité marchande, d'adéquation à un usage particulier et d'absence
+   de contrefaçon.
+
+6. RESPECT DES LOIS
+   L'Utilisateur s'engage à respecter l'ensemble des lois et réglementations
+   applicables, notamment :
+   • La loi informatique et libertés
+   • Le code pénal concernant l'accès frauduleux aux systèmes
+   • Les réglementations sur la cybersécurité
+   • Les conventions internationales sur la cybercriminalité
+
+7. JURIDICTION
+   Tout litige relatif à l'utilisation de ce logiciel relève de la
+   compétence des tribunaux.
+
+                    CONDITIONS D'UTILISATION
+
+EN UTILISANT CE LOGICIEL, L'UTILISATEUR RECONNAÎT :
+✓ Avoir lu et compris les termes de cette licence
+✓ Accepter d'être légalement responsable de son utilisation
+✓ Utiliser le logiciel uniquement dans un cadre autorisé
+✓ Ne pas tenir les auteurs responsables des mauvaises utilisations
+
+Pour toute question concernant cette licence :
+✉️ Contactez l'auteur de Korex via le dépôt officiel GitHub
+
+                    "Avec grand pouvoir vient grande responsabilité"

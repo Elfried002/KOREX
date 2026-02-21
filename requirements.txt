@@ -1,0 +1,119 @@
+# Korex - Dépendances Python v2.0
+# Version COMPLÈTE avec tous les modules nécessaires
+# Installation: pip install -r requirements.txt
+
+# ============================================================================
+# CORE - Dépendances essentielles
+# ============================================================================
+
+# Coloration du terminal
+colorama==0.4.6
+
+# Requêtes HTTP
+requests==2.31.0
+
+# Parsing d'arguments avancé
+argcomplete==3.1.6
+
+# ============================================================================
+# REPORTING - Pour la génération de rapports
+# ============================================================================
+
+# Templates HTML
+Jinja2==3.1.2
+
+# Conversion HTML -> PDF
+weasyprint==60.2
+
+# ============================================================================
+# UTILITIES - Utilitaires divers
+# ============================================================================
+
+# YAML pour configuration
+PyYAML==6.0.1
+
+# Tables dans le terminal
+tabulate==0.9.0
+
+# SSH pour mouvements latéraux
+paramiko==3.4.0
+
+# Cryptographie avancée
+cryptography==42.0.5
+
+# Manipulation d'adresses IP
+ipaddress==1.0.23
+
+# ============================================================================
+# PARSING - Analyse de données
+# ============================================================================
+
+# Parsing de logs
+pyparsing==3.1.2
+
+# Expressions régulières améliorées
+regex==2023.12.25
+
+# ============================================================================
+# CLI ENHANCEMENTS - Améliorations de l'interface
+# ============================================================================
+
+# Prompt interactif avancé
+prompt-toolkit==3.0.43
+
+# Barres de progression
+tqdm==4.66.2
+
+# ============================================================================
+# INTÉGRATIONS - Dépendances spécifiques
+# ============================================================================
+
+# SOCKS proxy (pour pivoting)
+PySocks==1.7.1
+
+# Informations réseau (pour Ligolo)
+netifaces==0.11.0
+
+# Planification (pour key rotation)
+schedule==1.2.0
+
+# Process management (pour subprocess_wrapper)
+psutil==5.9.8
+
+# ============================================================================
+# PACKAGING - Pour pkg_resources
+# ============================================================================
+
+# setuptools fournit pkg_resources
+setuptools==69.0.3
+
+# ============================================================================
+# ADDITIONAL TOOLS - Outils supplémentaires (optionnels)
+# ============================================================================
+
+# Web scraping (optionnel)
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Graphiques pour rapports (optionnel)
+matplotlib==3.8.2
+pillow==10.1.0
+
+# ============================================================================
+# NOTES D'INSTALLATION
+# ============================================================================
+# Installation avec virtualenv (recommandé):
+#   python3 -m venv venv
+#   source venv/bin/activate  # Linux/Mac
+#   venv\Scripts\activate     # Windows
+#   pip install -r requirements.txt
+#
+# Pour weasyprint sur Windows, des dépendances supplémentaires peuvent être nécessaires:
+#   https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#windows
+#
+# Pour netifaces sur Windows, installer Visual C++ Build Tools:
+#   https://visualstudio.microsoft.com/visual-cpp-build-tools/
+#
+# ============================================================================
+# FIN
+# ============================================================================
