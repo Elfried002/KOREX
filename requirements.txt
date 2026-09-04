@@ -10,7 +10,7 @@
 colorama==0.4.6
 
 # Requêtes HTTP
-requests==2.31.0
+requests==2.33.0
 
 # Parsing d'arguments avancé
 argcomplete==3.1.6
@@ -20,10 +20,10 @@ argcomplete==3.1.6
 # ============================================================================
 
 # Templates HTML
-Jinja2==3.1.2
+Jinja2==3.1.6
 
 # Conversion HTML -> PDF
-weasyprint==60.2
+weasyprint==69.0
 
 # ============================================================================
 # UTILITIES - Utilitaires divers
@@ -36,10 +36,10 @@ PyYAML==6.0.1
 tabulate==0.9.0
 
 # SSH pour mouvements latéraux
-paramiko==3.4.0
+paramiko==5.0.0
 
 # Cryptographie avancée
-cryptography==42.0.5
+cryptography==50.0.0
 
 # Manipulation d'adresses IP
 ipaddress==1.0.23
@@ -62,7 +62,7 @@ regex==2023.12.25
 prompt-toolkit==3.0.43
 
 # Barres de progression
-tqdm==4.66.2
+tqdm==4.66.3
 
 # ============================================================================
 # INTÉGRATIONS - Dépendances spécifiques
@@ -85,7 +85,7 @@ psutil==5.9.8
 # ============================================================================
 
 # setuptools fournit pkg_resources
-setuptools==69.0.3
+setuptools==83.0.0
 
 # ============================================================================
 # ADDITIONAL TOOLS - Outils supplémentaires (optionnels)
@@ -93,11 +93,11 @@ setuptools==69.0.3
 
 # Web scraping (optionnel)
 beautifulsoup4==4.12.3
-lxml==5.1.0
+lxml==6.1.0
 
 # Graphiques pour rapports (optionnel)
 matplotlib==3.8.2
-pillow==10.1.0
+pillow==12.3.0
 
 # ============================================================================
 # NOTES D'INSTALLATION
